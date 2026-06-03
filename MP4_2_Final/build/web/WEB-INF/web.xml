@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="3.1" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd">
+       
+    <!-- ServletContext -->    
+    <context-param>
+        <param-name>subject</param-name>
+        <param-value>ICS2608</param-value>
+    </context-param>
+    
+    <context-param>
+        <param-name>section</param-name>
+        <param-value>2CSC</param-value>
+    </context-param>
+    
+    <context-param>
+        <param-name>member1_lastName</param-name>
+        <param-value>JONSON</param-value>
+    </context-param>
+    
+     <context-param>
+        <param-name>member2_lastName</param-name>
+        <param-value>UDAL</param-value>
+    </context-param>
+    
+    <context-param>
+        <param-name>member1_firstName</param-name>
+        <param-value>ANNE CAROL</param-value>
+    </context-param>
+    
+     <context-param>
+        <param-name>member2_firstName</param-name>
+        <param-value>JOSHUA URIEL</param-value>
+    </context-param>
+    
+    <context-param>
+        <param-name>mp</param-name>
+        <param-value>MP4</param-value>
+    </context-param>
+    
+    <!--  Servlets  -->
+    <servlet>
+        <servlet-name>RedirectToLoginPage</servlet-name>
+        <servlet-class>controller.RedirectToLoginPage</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RedirectToLoginPage</servlet-name>
+        <url-pattern>/RedirectToLoginPage</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>LogInServlet</servlet-name>
+        <servlet-class>controller.LogInServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LogInServlet</servlet-name>
+        <url-pattern>/LogInServlet</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>LogoutServlet</servlet-name>
+        <servlet-class>controller.LogoutServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LogoutServlet</servlet-name>
+        <url-pattern>/LogoutServlet</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>StudentDashboardServlet</servlet-name>
+        <servlet-class>controller.StudentDashboardServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StudentDashboardServlet</servlet-name>
+        <url-pattern>/StudentDashboardServlet</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>ProfessorDashboardServlet</servlet-name>
+        <servlet-class>controller.ProfessorDashboardServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ProfessorDashboardServlet</servlet-name>
+        <url-pattern>/ProfessorDashboardServlet</url-pattern>
+    </servlet-mapping>
+    
+    <!--  Welcome Files  -->
+    <welcome-file-list>
+        <welcome-file>/view/landingPage.jsp</welcome-file>
+        <welcome-file>/view/login.jsp</welcome-file>
+    </welcome-file-list>
+    
+    <!-- Error Pages -->
+    <error-page>
+        <error-code>404</error-code>
+        <location>/view/error/error404.jsp</location>
+    </error-page>
+    
+    <error-page>
+        <error-code>403</error-code>
+        <location>/view/error/error403.jsp</location>
+    </error-page>
+    
+    <error-page>
+        <error-code>500</error-code>
+        <location>/view/error/error500.jsp</location>
+    </error-page>
+    
+    <error-page>
+        <exception-type>java.lang.Exception</exception-type>
+        <location>/view/genericError.jsp</location>
+    </error-page>
+    
+    <session-config>
+        <session-timeout>
+            1
+        </session-timeout>
+    </session-config>
+    
+</web-app>

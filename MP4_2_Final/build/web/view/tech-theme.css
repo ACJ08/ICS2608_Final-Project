@@ -1,0 +1,670 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Roboto+Mono:wght@300;400;700&display=swap');
+
+:root {
+    --primary-color: #26D0CE;
+    --secondary-color: #283E51;
+    --accent-color: #4B79A1;
+    --text-color: #ECF0F1;
+    --background-color: #0F2027;
+    --card-background: rgba(255, 255, 255, 0.1);
+    --input-background: rgba(255, 255, 255, 0.2);
+}
+
+body {
+
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+
+}
+
+/* Header Styles */
+
+/* Add these new classes to your existing CSS file */
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.logo-title-container {
+  display: flex;
+  align-items: center;
+}
+
+.course-info {
+    font-size: 0.9rem;
+    color: var(--text-color);
+    margin: 0 20px; 
+}
+
+header {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+.login-button, .logout-button {
+  white-space: nowrap; /* Prevent button text from wrapping */
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 70px;
+    height: auto;
+    margin-right: 10px;
+}
+
+.site-title {
+    font-size: 35px;
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+
+.button, .login-button {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+
+}
+
+.button:hover, .login-button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* Hero Section Styles */
+.hero {
+
+/*    background-color: var(--secondary-color);*/
+    background-color: #0F2027;
+    color: var(--text-color);
+    text-align: center;
+    padding: 5rem 0;
+}
+
+.hero-title {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    opacity: 0;
+    transform: translateY(20px);
+     animation: fadeInUp 0.5s ease 0.2s forwards;
+}
+
+.hero-subtitle {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.5s ease forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    animation: fadeInUp 0.5s ease 0.2s forwards;
+}
+
+/* Headings */
+h1, .hero-title {
+    font-size: 4rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+h2, .section-title {
+    font-size: 3rem;
+    font-weight: 800;
+}
+h3, .subsection-title {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+p {
+    font-size: 1.5rem;
+    font-family: 'Roboto Mono', monospace;
+}
+
+
+/* Section Styles */
+.section {
+    padding: 4rem 0;
+}
+
+.section-title {
+    font-size: 4rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    background: #ECF0F1;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.card {
+    background-color: var(--card-background);
+    border-radius: 10px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* How It Works Section Styles */
+.how-it-works {
+    background: var(--secondary-color);
+}
+#how-it-works h2.section-title {
+    color: green; /* Apply primary color to specific headings */
+}
+
+
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.text-container, .video-container {
+    flex: 1;
+}
+
+.video-container video {
+    width: 100%;
+    height: 450px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.video-container:hover video {
+    transform: scale(1.05);
+}
+
+/* Testimonials Section Styles */
+.testimonials {
+    background: var(--secondary-color);
+    padding-bottom: 3rem; /* Adds space below the entire section */
+}
+
+.testimonial {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2rem;
+    background: var(--card-background);
+    padding: 2rem;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.testimonial:hover {
+    transform: translateY(-5px);
+}
+
+.testimonial-image {
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-right: 2rem;
+}
+
+.testimonial-content {
+    flex: 1;
+}
+
+.testimonial-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #26D0CE;
+}
+
+/* About Us Section Styles */
+.about-us {
+/*    background: var(--primary-color);*/
+      background: #0F2027;
+}
+
+.about-content {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.team-member {
+    text-align: center;
+    margin-bottom: 2rem; /* Adds space between team members */
+}
+
+
+.team-member-image {
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border-radius: 25px; /* Makes the corners rounded */
+}
+
+.about-description {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 2rem; /* Adds space below the description */
+}
+
+
+/* Contact Us Section Styles */
+.contact-us {
+    background: var(--accent-color);
+    text-align: center;
+}
+.contact-us .button {
+    background: #0F2027;
+    margin-bottom: 20px; 
+}
+
+/* Footer Styles */
+.footer {
+    background: var(--secondary-color);
+    box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.2);
+    color: var(--text-color);
+    text-align: center;
+    padding: 0.5rem 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+th, td {
+    padding: 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid var(--card-background);
+}
+
+th {
+    background-color: rgba(38, 208, 206, 0.2);
+    font-weight: bold;
+}
+
+/* Form Styles */
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"] {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid var(--input-background);
+    border-radius: 5px;
+    background-color: var(--input-background);
+    color: var(--text-color);
+}
+
+.login-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--text-color);
+}
+
+/* Login Page Specific Styles */
+
+/* Styles for the login page using the id on html */
+#login-page body {
+    background-image: url('https://static.wixstatic.com/media/adbc13_d0176d97ae8441b8a7a5614b28aa55c3~mv2.jpg/v1/fill/w_2742,h_1455,al_c,q_90,usm_0.66_1.00_0.01,enc_auto/adbc13_d0176d97ae8441b8a7a5614b28aa55c3~mv2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.login-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 2rem;
+}
+
+
+.login-left {
+
+    color: var(--text-color);
+    text-align: left;
+    margin-left: 20%;
+
+}
+.logo-title-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+
+
+.login-right {
+    
+    background-color: var(--card-background);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+    width: 400px;
+    max-width: 400px;
+    margin-right: 15%;
+}
+.login-logo {
+    width: 31%;
+    height: auto;
+    margin-right: 0.5rem;
+    
+}
+.login-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-title {
+    font-size: 2rem;
+    margin: 0;
+    font-weight: 700;
+}
+.login-subtitle {
+    font-size: 1rem;
+    margin-top: 0.25rem;
+    font-weight: 300;
+
+}
+
+.login-form label {
+    color: var(--text-color);
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    width: 100%;
+    max-width: 95%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid var(--primary-color);
+    border-radius: 4px;
+    background-color: var(--input-background);
+    color: var(--text-color);
+    font-size: 0.9rem;
+    
+}
+.login-form input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+
+
+.login_btn {
+    width: 100%;
+    max-width: 300px;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    text-align: center;
+    text-decoration: none;
+    display: block;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 1rem auto;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    font-family: 'Orbitron', sans-serif;
+}
+.login_btn:hover {
+    background-color: var(--accent-color);
+    transform: translateY(-2px);
+}
+
+.return-home {
+    display: block;
+    text-align: center;
+    margin-top: 1rem;
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.return-home:hover {
+
+    text-decoration: underline;
+}
+
+
+
+/* Professor Dashboard Specific Styles */
+        /* New styles added for improved layout and design */
+        
+.subject-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+
+.subject-heading {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* Added for better mobile viewing */
+.table-responsive {
+    overflow-x: auto;
+}
+
+/* Updated for improved table styling */
+.grade-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 0.5rem;
+}
+
+.grade-table th,
+.grade-table td {
+    padding: 1rem;
+    text-align: left;
+    background-color: var(--card-background);
+}
+
+.grade-table th {
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+/*    letter-spacing: 0.05em;*/
+}
+
+.grade-table tr {
+    transition: background-color 0.3s ease;
+}
+
+.grade-table tr:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Modified for better alignment of form elements */
+.grade-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.grade-table th.modify-column {
+    text-align:center;
+}
+
+/* New class for aligning grade input fields */
+.grade-inputs {
+    display: flex;
+    gap: 0.5rem;
+}
+
+/* New class for styling the update button */
+.update-button {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    width: 100%;
+    max-width: 120px;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+    }
+
+    .course-info {
+        margin: 1rem 0;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .flex-container {
+        flex-direction: column;
+    }
+
+    .testimonial {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .testimonial-image {
+        margin-right: 0;
+        margin-bottom: 1rem;
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .login-container {
+        flex-direction: column;
+    }
+}
+
+/* Login Page Specific Styles */
+
+/* Target header and footer only on the login page */
+#login-page header, #login-page footer {
+    background-color: rgba(15, 32, 39, 0.5); /* Transparent background matching the main background */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Soft shadow to emphasize header/footer */
+
+}
+
+/* Ensure text color and other styles are still applied */
+#login-page header p, #login-page footer p {
+    color: var(--text-color); /* Ensure the text remains readable */
+}
+
+
+.professor-header {
+    font-size: 3.5rem;  
+    text-align: center;
+    color: var(--text-color);  
+    text-transform: uppercase;  
+}
