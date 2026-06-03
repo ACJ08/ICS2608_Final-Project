@@ -1,6 +1,4 @@
-Here’s a clean, GitHub-ready **README.md** based on your content (structured, readable, and professional):
 
----
 
 # EduGrade
 
