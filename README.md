@@ -6,7 +6,7 @@
 
 * Jonson, Anne Carol
 * Udal, Joshua Uriel
-* 2CSC
+
 
 ---
 
